@@ -230,7 +230,7 @@ select s.student_id, s.student_name,
 select * from audit_enrollment_grades;
 
 
---Show a student’s enrollments (courses + grades).
+--Show a studentâ€™s enrollments (courses + grades).
 select s.student_name, c.course_name, e.grade
 from enrollments e
 join students s on e.student_id = s.student_id
